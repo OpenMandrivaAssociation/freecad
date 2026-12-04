@@ -27,8 +27,8 @@
 
 Summary:	FreeCAD is a general purpose 3D CAD modeler
 Name:		%{name}
-Version:	1.1.3
-Release:	5
+Version:	26.3
+Release:	1
 License:	GPL and LGPL
 Group: 		Graphics
 Url:		https://freecadweb.org
@@ -59,6 +59,8 @@ BuildRequires:	doxygen
 BuildRequires:	graphviz
 BuildRequires:	swig
 BuildRequires:	boost-devel
+BuildRequires:	pkgconfig(icu-uc)
+BuildRequires:	pkgconfig(icu-i18n)
 BuildRequires:	cmake(Microsoft.GSL)
 BuildRequires:	coin-doc
 BuildRequires:	cmake(coin)
@@ -105,7 +107,7 @@ BuildRequires:	freeimage-devel
 BuildRequires:	gl2ps-devel
 BuildRequires:	glibc-devel
 BuildRequires:	hdf5-devel
-BuildRequires:	java-devel
+BuildRequires:	jdk-current
 BuildRequires:	libharu-devel
 BuildRequires:	python-vtk
 BuildRequires:	python-vtk-qt
