@@ -128,8 +128,8 @@ BuildRequires: 	pkgconfig(libtiff-4)
 BuildRequires:	pkgconfig(proj)
 BuildRequires:	pkgconfig(python3)
 %if %{with shiboken}
-BuildRequires:	pkgconfig(pyside6)
-BuildRequires:	pkgconfig(shiboken6)
+BuildRequires:	pkgconfig(pyside6) >= 6.12
+BuildRequires:	pkgconfig(shiboken6) >= 6.12
 %endif
 BuildRequires:	pkgconfig(sm)
 BuildRequires:	pkgconfig(sqlite3)
@@ -159,8 +159,8 @@ Requires:	python%{pyver}dist(matplotlib)
 #Requires:	python3dist(pycollada)
 Requires:	python%{pyver}dist(six)
 %if %{with shiboken}
-Requires:	pyside6
-#Requires:	python%{pyver}dist(shiboken6)
+Requires:	pyside6 >= 6.12
+#Requires:	python%%{pyver}dist(shiboken6)
 %endif
 #Requires:	openscad
 Requires:	qt6-qttools-assistant
