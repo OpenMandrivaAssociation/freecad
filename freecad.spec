@@ -222,8 +222,11 @@ rm -rf src/zipios++
 
 %build
 export CMAKE_GENERATOR=Ninja 
+# Shared libraries are linked with --no-undefined. FreeCAD's default leaves
+# libpython unresolved and relies on macOS dynamic_lookup.
 %cmake -Wno-dev \
 	-DBUILD_ENABLE_CXX_STD:STRING="C++20" \
+	-DBUILD_DYNAMIC_LINK_PYTHON=ON \
 	-DCMAKE_INSTALL_PREFIX=%{_libdir}/%{name} \
 	-DCMAKE_INSTALL_BINDIR=bin \
 	-DCMAKE_INSTALL_DATADIR=%{_datadir}/%{name} \
