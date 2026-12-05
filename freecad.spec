@@ -186,6 +186,7 @@ platforms.
 %doc README.md SECURITY.md
 %{_docdir}/%{name}/LICENSE.html
 %{_docdir}/%{name}/ThirdPartyLibraries.html
+%license %{_docdir}/%{name}/URWGothic-LICENSE.OFL
 %{_bindir}/*
 %{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/scalable/apps/%{name}.svg
@@ -305,4 +306,6 @@ install -Dpm 0644 %{SOURCE2} %{buildroot}%{_mandir}/man1/%{name}.1
 #rm -r %{buildroot}%{_libdir}/%{name}/include
 rm -r %{buildroot}%{_libdir}/%{name}/share/pkgconfig
 rm -r %{buildroot}%{_includedir}/OndselSolver
+# Bundled Clipper2 installs its headers into the system include dir.
+rm -rf %{buildroot}%{_includedir}/clipper2
 
