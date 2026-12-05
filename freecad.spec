@@ -147,6 +147,7 @@ BuildRequires:	python%{pyver}dist(cxx)
 BuildRequires:	python-cxx-devel
 %endif
 BuildRequires:	python%{pyver}dist(matplotlib)
+BuildRequires:	python%{pyver}dist(lark)
 %if %{with smesh}
 BuildRequires:	smesh-devel
 %endif
