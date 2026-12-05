@@ -59,6 +59,8 @@ BuildRequires:	doxygen
 BuildRequires:	graphviz
 BuildRequires:	swig
 BuildRequires:	boost-devel
+# Boost.Stacktrace headers include <unwind.h>.
+BuildRequires:	pkgconfig(libunwind-llvm)
 BuildRequires:	pkgconfig(icu-uc)
 BuildRequires:	pkgconfig(icu-i18n)
 BuildRequires:	cmake(Microsoft.GSL)
